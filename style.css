@@ -1,0 +1,97 @@
+/* Общие стили страницы */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Шапка (заголовок в таблице) */
+h1 {
+    color: #005a9c;
+    margin-bottom: 10px;
+}
+
+/* Баннер */
+img[alt="Баннер с основным товаром"] {
+    display: block;
+    margin: 0 auto;
+    border: 2px solid #005a9c;
+}
+
+/* Слои с товарами */
+.apDiv1, .apDiv2, .apDiv3, .apDiv4, .apDiv5 {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.apDiv1:hover, .apDiv2:hover, .apDiv3:hover, .apDiv4:hover, .apDiv5:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* Изображения товаров */
+.apDiv1 img, .apDiv2 img, .apDiv3 img, .apDiv4 img, .apDiv5 img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* Название товара (гиперссылка) */
+.apDiv1 a, .apDiv2 a, .apDiv3 a, .apDiv4 a, .apDiv5 a {
+    display: block;
+    text-align: center;
+    color: #005a9c;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 8px;
+}
+
+.apDiv1 a:hover, .apDiv2 a:hover, .apDiv3 a:hover, .apDiv4 a:hover, .apDiv5 a:hover {
+    text-decoration: underline;
+}
+
+/* Цена */
+.apDiv1 p, .apDiv2 p, .apDiv3 p, .apDiv4 p, .apDiv5 p {
+    text-align: center;
+    color: #d32f2f;
+    font-size: 1.1em;
+    margin-top: 5px;
+}
+
+/* Страница с описанием товара */
+.product-page h2 {
+    color: #005a9c;
+    text-align: center;
+}
+
+.product-page img {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+}
+
+.product-page p {
+    max-width: 700px;
+    margin: 0 auto 20px;
+    padding: 0 15px;
+}
+
+.product-page a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #005a9c;
+    color: #fff !important;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.product-page a:hover {
+    background-color: #00407a;
+}
